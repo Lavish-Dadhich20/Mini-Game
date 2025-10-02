@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rock Paper Scissor</h1>
+            <p class="subtitle">Can you beat the bot?</p>
+        </header>
+        <div class="choices">
+            <div class="choice" id="rock">
+                <img src="rock.png" alt="rock">
+                <span class="choice-label">Rock</span>
+            </div>
+            <div class="choice" id="paper">
+                <img src="paper.png" alt="paper">
+                <span class="choice-label color=">Paper</span>
+            </div>
+            <div class="choice" id="scissor">
+                <img src="scissors.png" alt="scissor">
+                <span class="choice-label">Scissor</span>
+            </div>
+        </div>
+        <div class="score-board">
+            <div class="score">
+                <p id="user-score">0</p>
+                <p>You</p>
+            </div>
+            <div class="score">
+                <p id="bot-score">0</p>
+                <p>Bot</p>
+            </div>
+        </div>
+        <div class="msg-container">
+            <p id="msg">Play Your Move</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
